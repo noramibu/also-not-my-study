@@ -1,6 +1,6 @@
-# 🎯 Мяу Мяу - Мяу по Мяу
+res = "# 🎯 Мяу Мяу - Мяу по Мяу
 
-<img width="600" height="340" alt="image" src="https://github.com/user-attachments/assets/2caae016-12ce-43d9-ad87-2d89f6f88dbb" />
+<img width=\"600\" height=\"340\" alt=\"image\" src=\"https://github.com/user-attachments/assets/2caae016-12ce-43d9-ad87-2d89f6f88dbb\" />
 
 ## 👨‍💻 Мяу по мяу
 
@@ -18,7 +18,7 @@
 - Мяу мяу мяу для мяу мяу
 - Мяу мяу мяу мяу
 
-## 📋 Мяу "Мяу Мяу"
+## 📋 Мяу \"Мяу Мяу\"
 
 ### ✨ Мяу мяу мяу?
 **Мяу Мяу** — мяу мяу мяу, мяу мяу мяу Мяу. Мяу мяу мяу мяу мяу мяу мяу мяу.
@@ -132,3 +132,8 @@ markdown-master/
 │   └── best-practices.md  # Мяу мяу
 └── resources/             # Мяу мяу
     └── links.md           # Мяу мяу
+";
+
+fn main() {
+    println!("{}", res);
+}
